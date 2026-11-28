@@ -74,6 +74,7 @@ class DbusProxy(CmdBuilder):
         )
         self.session_opt("log")
         self.session_opt("filter")
+        self.session_talk("org.freedesktop.portal.*")
         self.system_args(
             "unix:path=/run/dbus/system_bus_socket",
             self.system_bus,
